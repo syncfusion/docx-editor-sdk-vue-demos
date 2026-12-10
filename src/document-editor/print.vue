@@ -267,7 +267,7 @@ export default {
             zoomFactor: "100%",
             editorHeight: "100%",
             numbericTextWidth: "120px",
-            hostUrl: 'http://localhost:62529/api/documenteditor/import'
+            hostUrl: 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/import'
         }
     },
     provide:{
@@ -319,7 +319,7 @@ export default {
             this.zoomFactor = Math.round(this.$refs.documenteditor.ej2Instances.zoomFactor * 100) + '%';
         },
         loadFile: function (path) {
-            let hostUrl = 'http://localhost:62529/api/documenteditor/import';
+            let hostUrl = 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/import';
             let httpRequest = new XMLHttpRequest();
             httpRequest.open('POST', hostUrl, true);
             let waitingPopUp = document.getElementById('waiting-popup');

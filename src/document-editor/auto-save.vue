@@ -135,7 +135,7 @@ export default {
     },
     data: function() {
         return {
-          hostUrl : 'http://localhost:62529/api/documenteditor/',
+          hostUrl : 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/',
           documentName : 'Auto Save',
           documentTitle: 'Untitled Document',
           contentChanged:false,

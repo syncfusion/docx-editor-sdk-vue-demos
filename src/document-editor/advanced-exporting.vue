@@ -206,7 +206,7 @@ export default {
             select: this.exportChange
         });
         return {
-            hostUrl: 'http://localhost:62529/api/documenteditor/',
+            hostUrl: 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/',
             documentName: 'Getting Started',
             documentTitle: 'Untitled Document',
             iconStyle:

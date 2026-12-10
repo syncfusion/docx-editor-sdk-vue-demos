@@ -50,20 +50,17 @@
         {
             "url": "comments",
             "name": "Comments",
-            "type": "update",
             "category": "Review",
             "description": "The Document Editor component supports add and edit comments in a Word document for a comment discussion."
         },
 		 {
             "url": "track-changes",
             "name": "Track Changes",
-            "type": "update",
             "category": "Review",
             "description": "The Document Editor component in JavaScript platform allows users to view, make changes and accept or reject them in a Word document." 
         },
 		{
             "url": "compare-documents",
-            "type": "new",
             "name": "Compare Documents",
             "category": "Review",
             "description": "This example demonstrates Word document comparison in the Document Editor. Upload two documents and click Compare button to view differences as tracked changes."
@@ -173,7 +170,6 @@
             "url": "content-navigation",
             "name": "Content Navigation",
             "category": "View",
-            "type": "new",
             "description":"The Document Editor supports finding and highlighting content, creating bookmarks, and navigating between findings."
         },
         {

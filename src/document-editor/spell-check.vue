@@ -213,7 +213,7 @@
     data: function () {
       return {
         hostUrl:
-          'http://localhost:62529/api/documenteditor/',
+          'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/',
         settings: {showRuler: true, colorPickerSettings : {mode: 'Palette' , modeSwitcher: true , showButtons: true }},
         documentName: 'Spell Checking',
         languageData: [

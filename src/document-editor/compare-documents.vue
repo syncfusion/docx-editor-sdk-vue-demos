@@ -66,14 +66,14 @@
     <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 12px;">  
       <!-- Checkbox -->
       <div>
-        <label style="cursor: pointer;">
+      <label style="cursor: pointer;">
           <input
             type="checkbox"
             :checked="showResult"
             @change="onShowResultChange"
             style="margin-right: 6px;" />
           <span>Show comparison results with tracked changes</span>
-        </label>
+      </label>
       </div>
       <!-- Buttons -->
       <div style="display: flex; gap: 10px; margin-right: 32px;">
@@ -204,7 +204,7 @@ export default {
       showResult: true,
       compareClicked: false,
       showRevisions: false,
-      serviceUrl: 'http://localhost:62529/api/documenteditor/'
+      serviceUrl: 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/'
     };
   },
   mounted() {

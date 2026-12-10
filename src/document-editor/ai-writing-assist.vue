@@ -50,7 +50,7 @@ export default {
     },
     data() {
         return {
-            seviceurl: 'http://localhost:62529/api/documenteditor/',
+            seviceurl: 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/',
             docToolbarItems: ['New', 'Open', 'Separator', toolItem, 'Separator', 'Undo', 'Redo', 'Separator', 'Image', 'Table', 'Hyperlink', 'Bookmark', 'TableOfContents', 'Separator', 'Header', 'Footer', 'PageSetup', 'PageNumber', 'Break', 'InsertFootnote', 'InsertEndnote', 'Separator', 'Find', 'Separator', 'Comments', 'TrackChanges', 'Separator', 'LocalClipboard', 'RestrictEditing', 'Separator', 'FormFields', 'UpdateFields', 'ContentControl'] as CustomToolbarItemModel[],
             toneValue: 'Professional',
             formatValue: 'Paragraph',

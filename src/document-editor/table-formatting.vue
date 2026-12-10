@@ -109,7 +109,7 @@ export default {
     },
     data: function() {
         return {
-          hostUrl : 'http://localhost:62529/api/documenteditor/',
+          hostUrl : 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/',
           documentName : 'Table Formatting',
           documentTitle: 'Untitled Document',
           iconStyle: 'float:right;background: transparent;box-shadow:none;border-color: transparent;border-radius: 2px;color:inherit;font-size:12px;text-transform:capitalize;margin-top:4px;height:28px;font-weight:400;font-family:inherit;',
