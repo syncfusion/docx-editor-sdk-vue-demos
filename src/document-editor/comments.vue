@@ -139,7 +139,7 @@ export default {
     },
     data: function() {
         return {           
-          hostUrl : 'http://localhost:62529/api/documenteditor/',
+          hostUrl : 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/',
           settings: {showRuler: true, commentSettings: { highlightCommentsByAuthor : true }, mentionSettings: { dataSource: mentionData, fields: { text: 'Name' }}},
           documentName : 'Comments',
           documentTitle: 'Untitled Document',

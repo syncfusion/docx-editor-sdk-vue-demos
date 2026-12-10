@@ -231,7 +231,7 @@ export default {
     },
     data: function() {
         return {
-          hostUrl : 'http://localhost:62529/api/documenteditor/',
+          hostUrl : 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/',
           documentName : 'Mail Merge',
           documentTitle: 'Untitled Document',
           iconStyle: 'float:right;background: transparent;box-shadow:none;border-color: transparent;border-radius: 2px;color:inherit;font-size:12px;text-transform:capitalize;margin-top:4px;height:28px;font-weight:400;font-family:inherit;',
@@ -499,7 +499,7 @@ export default {
                // waitingPopUp = document.getElementById('waiting-popup');
                 //inActiveDiv = document.getElementById('popup-overlay');
                 this.showHideWaitingIndicator(true);
-                var baseUrl = 'http://localhost:62529/api/documenteditor/MailMerge';
+                var baseUrl = 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/MailMerge';
                 var httpRequest = new XMLHttpRequest();
                 httpRequest.open('POST', baseUrl, true);
                 httpRequest.setRequestHeader('Content-Type', 'application/json;charset=UTF-8');

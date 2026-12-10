@@ -251,7 +251,7 @@ export default {
             documentName: 'Insert Templates',
             titileStyle:
                 'text-transform:capitalize;font-weight:400;font-family:inherit;text-overflow:ellipsis;white-space:pre;overflow:hidden;user-select:none;cursor:text; vertical-align:text-top',
-            hostUrl: 'http://localhost:62529/api/documenteditor/',
+            hostUrl: 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/',
             isDialogOpen: false,
             selectedItem: null,
             viewTemplateName: "Template Preview",

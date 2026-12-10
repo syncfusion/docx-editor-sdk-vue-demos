@@ -5,7 +5,7 @@
         <div id="documenteditor_titlebar" class="e-de-ctn-title"></div>
         <ejs-documenteditorcontainer ref='container' id='DocumentEditor' :enableToolbar='true' height="100%"
           width='100%' :customContextMenuSelect="customContextMenuSelect" :created="created"
-          serviceUrl='http://localhost:62529/api/documenteditor/'>
+          serviceUrl='https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/'>
         </ejs-documenteditorcontainer>
         <ejs-dialog ref="dialog" id='dialog' header='AI Rephrase' :showCloseIcon='true' :buttons='docButton'
           :visible='false' target='#DocumentEditor' width='50%' height='auto' :isModal='true' :close='onclose'
